@@ -1,0 +1,18 @@
+# Daftar IP server TARGET untuk deploy Netdata agent (Native/monolith)
+# Deploy dari SERVER PUSAT (parent Netdata)
+#
+# Sebelumnya di server pusat:
+#   export PARENT_URL=http://10.0.0.5:19999
+#   export API_KEY=<api_key_dari_parent>
+#
+# Cara dapatkan API key:
+# http://SERVER_PUSAS:19999 → ⚙️ Settings → Management → API Keys
+#
+# Cara pakai:
+#   ./deploy-bulk.sh servers.txt
+#
+# Contoh:
+10.0.1.10
+10.0.1.11
+10.0.1.12
+# 10.0.2.100
